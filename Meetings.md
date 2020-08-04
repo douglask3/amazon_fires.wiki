@@ -4,7 +4,10 @@
 
 ### Amazon fires 2020
 
-### Australian fires
+### Australian fires 2019/2020
+
+* Fire drivers? (Weather/fuel/ignitions/land and fire management?)
+* Climate drivers? (ENSO, IOD, RSW and/or climate change?)
 
 ### Linking to climate attribution
 
