@@ -40,17 +40,21 @@ Recent Paper:
 * Ning send round GLM paper on FRP.
 Please add 👍 
 
-### Australian fires 2019/2020
+### Australian fires 2019/2020 = Attribution studies
 
-### Attribution studies
+* Extend Oxford groups attribution study to include ConFIRE variables - for now, that's just burnt area :D
+* That way we can remove human signal from fire weather
 
+Other stuff we should still think about
+* ENSO, IOD, Rapid Strat warming.
+* 
 SL: Monthly attribution variables
     Global and regional
 
 Rejigging of the model to get working with attribution variables.
 
 * Fire drivers? (Weather/fuel/ignitions/land and fire management?)
-* Climate drivers? (ENSO, IOD, RSW and/or climate change?)
+* Climate drivers? ( and/or climate change?)
 
 * IMOGEN
 * Get CMIP6 data - ESMVal Tools.
