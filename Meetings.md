@@ -9,6 +9,8 @@
 * Fire drivers? (Weather/fuel/ignitions/land and fire management?)
 * Climate drivers? (ENSO, IOD, RSW and/or climate change?)
 
+### INFERNO parameterisation
+
 ### Linking to climate attribution
 
 ### Model workflow
