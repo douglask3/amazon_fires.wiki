@@ -1,26 +1,40 @@
 # 04/08/2020
 
-## Stuff to talk about
+## Areas we're gonna focus on:
 
-### FRP - Sibearan fire
-* Different drivers, highlight difference in bioclimatic regions
-* Stong FRP rather than big BA
+### FRP
 
-* Replace BA with FRP
-* Global optimization and see what regions pop up?
-* What variables needed for attribution
+things to think about:
+* Are drivers different to the ones found for burnt area
+* Contrasting control strength in different  bioclimatic regions, i.e Savanna vs Tropical Humid forests vs Boreal Forest
+* What variables would be needed for modelling and/or attribution studies
 
-* (Maybe think about splitting into different FRP levels)
-
+Ideas that could be useful
+* Maybe think about splitting into different FRP levels
 * think about injection hights? 
 
-People:
-Yannis
-Ning
-Rob P
-PS
-SL
-CH
+Basic steps:
+* Replace BA with FRP
+* Run Global optimization and see what regions pop out.
+
+**People**:
+Inital causal influence study:
+* Yannis
+* Rob P
+* Ning
+* Doug
+* Chantelle
+
+Attribution (maybe as follow up)
+* Patrica
+* Sihan Li
+* Doug
+* Chantelle
+
+**Actions**
+* _**Ning**_: Send round FRP GLM paper
+* _**Yannis**_: Send _**Doug **_ global FRP data
+* _**Doug**_: Trying running ConFIRE with FRP
 
 Recent Paper:
 * Ning send round GLM paper on FRP.
